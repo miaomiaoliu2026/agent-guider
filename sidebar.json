@@ -1,0 +1,32 @@
+{
+  "title": "Max Agent 教程",
+  "nav": [
+    {
+      "title": "快速开始",
+      "children": [
+        { "title": "项目介绍", "path": "content/01-getting-started/01-intro.md" },
+        { "title": "环境准备", "path": "content/01-getting-started/02-setup.md" }
+      ]
+    },
+    {
+      "title": "核心概念",
+      "children": [
+        { "title": "什么是 Agent", "path": "content/02-core-concepts/01-what-is-agent.md" },
+        { "title": "记忆与状态", "path": "content/02-core-concepts/02-memory-state.md" },
+        {
+          "title": "工具调用",
+          "children": [
+            { "title": "函数调用", "path": "content/02-core-concepts/03-tool-calling/01-function-calling.md" },
+            { "title": "自定义工具", "path": "content/02-core-concepts/03-tool-calling/02-custom-tools.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "实战",
+      "children": [
+        { "title": "搭建第一个 Agent", "path": "content/03-practice/01-first-agent.md" }
+      ]
+    }
+  ]
+}
